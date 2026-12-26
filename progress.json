@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:40:30.993Z",
+  "generated_at": "2026-12-26T16:48:31.506Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -70,6 +70,17 @@
       "path": "math/0015-matrix-decompositions-lu-and-qr",
       "first_solved_at": "2026-12-26T16:40:30.814Z",
       "last_pushed_at": "2026-12-26T16:40:30.814Z"
+    },
+    "math:16": {
+      "kind": "math",
+      "id": "16",
+      "title": "Eigendecomposition and SVD",
+      "difficulty": "hard",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/16",
+      "path": "math/0016-eigendecomposition-and-svd",
+      "first_solved_at": "2026-12-26T16:48:30.980Z",
+      "last_pushed_at": "2026-12-26T16:48:30.980Z"
     }
   }
 }
