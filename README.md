@@ -2,11 +2,17 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**7** solved · 0 problems · 0 labs · 5 math · 2 intuition
+**8** solved · 1 problems · 0 labs · 5 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
 [**Browse the interactive portfolio**](https://kananmehra83109-create.github.io/deep-ml/) to replay this filling in over time.
+
+## Problems
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Linear Kernel Function](https://www.deep-ml.com/problems/45) | easy | 2026-12-26 | [solution](problems/0045-linear-kernel-function) |
 
 ## Math
 

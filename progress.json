@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:48:31.506Z",
+  "generated_at": "2026-12-26T18:05:01.941Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -81,6 +81,19 @@
       "path": "math/0016-eigendecomposition-and-svd",
       "first_solved_at": "2026-12-26T16:48:30.980Z",
       "last_pushed_at": "2026-12-26T16:48:30.980Z"
+    },
+    "problem:45": {
+      "kind": "problem",
+      "id": "45",
+      "title": "Linear Kernel Function",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/45",
+      "path": "problems/0045-linear-kernel-function",
+      "first_solved_at": "2026-12-26T18:05:01.483Z",
+      "last_pushed_at": "2026-12-26T18:05:01.483Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
